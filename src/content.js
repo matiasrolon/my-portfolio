@@ -51,11 +51,11 @@ export const content = {
           company: "E2E Travel Solutions",
           logo: "./e2e.jpeg",
           url: "https://www.e2etravelsolutions.com/",
-          period: "Abr 2021 — Oct 2026",
+          period: "Abr 2021 — Nov 2026",
           roles: [
             {
               role: "Tech Lead",
-              period: "Mar 2024 — Oct 2026",
+              period: "Mar 2024 — Nov 2026",
               bullets: [
                 "Liderazgo de un equipo de 3 desarrolladores: asignación de tareas, seguimiento de entregas (ClickUp) y code reviews. Definición de prioridades técnicas junto a Producto y el área de QA.",
                 "Diseño de la arquitectura backend de microservicios sobre AWS (ECS, API Gateway) para sistemas de venta online de vuelos y hoteles.",
@@ -207,11 +207,11 @@ export const content = {
           company: "E2E Travel Solutions",
           logo: "./e2e.jpeg",
           url: "https://www.e2etravelsolutions.com/",
-          period: "Apr 2021 — Oct 2026",
+          period: "Apr 2021 — Nov 2026",
           roles: [
             {
               role: "Tech Lead",
-              period: "Mar 2024 — Oct 2026",
+              period: "Mar 2024 — Nov 2026",
               bullets: [
                 "Led a team of 3 developers: task assignment, delivery tracking (ClickUp) and code reviews.",
                 "Defined technical priorities with Product and coordinated with the QA team.",
