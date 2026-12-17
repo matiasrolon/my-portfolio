@@ -113,6 +113,16 @@ export const content = {
       siteLabel: "Sitio",
       items: [
         {
+          name: "Chatbot RAG para Portfolio",
+          category: "AI Engineering",
+          categoryColor: "purple",
+          url: "https://github.com/matiasrolon/chat-rag-portfolio",
+          repoUrl: "https://github.com/matiasrolon/chat-rag-portfolio",
+          description:
+            "API RAG (Retrieval-Augmented Generation) construida con FastAPI, LangChain, ChromaDB y Google Gemini Flash para potenciar el asistente virtual integrado en este portfolio. Optimizada para operar a costo mínimo en Google Cloud Run con almacenamiento de documentos y snapshots vectoriales en GCS, más control de rate limit y consumo de tokens por IP en PostgreSQL (Supabase).",
+          tags: ["Python", "FastAPI", "LangChain", "RAG", "ChromaDB", "Gemini", "Cloud Run", "Supabase"],
+        },
+        {
           name: "Retroalimentación por pseudo-relevancia generativa",
           category: "Recuperación de Información",
           categoryColor: "blue",
@@ -120,7 +130,7 @@ export const content = {
           repoUrl: "https://github.com/matiasrolon/ri-query-optimization-by-rag",
           description:
             "Enmarcada dentro del área de Recuperación de Información, se propone realizar una comparación entre los métodos básicos de expansión de consultas y uno nuevo basado en la generación de términos adicionales a través del uso de un LLM contextualizado. El objetivo es optimizar la consulta original del usuario, formando una nueva que obtenga mejores resultados",
-          tags: ["LLM", "Query Expansion", "RAG", "Python"],
+          tags: ["LLM", "Query Expansion", "API OpenAI","Python"],
         },
         {
           name: "Predicción de bancarrota mediante métodos de ensamble",
@@ -301,6 +311,16 @@ export const content = {
       siteLabel: "Website",
       items: [
         {
+          name: "Portfolio RAG Chatbot",
+          category: "AI Engineering",
+          categoryColor: "purple",
+          url: "https://github.com/matiasrolon/chat-rag-portfolio",
+          repoUrl: "https://github.com/matiasrolon/chat-rag-portfolio",
+          description:
+            "RAG (Retrieval-Augmented Generation) API built with FastAPI, LangChain, ChromaDB, and Google Gemini Flash powering the virtual assistant integrated into this portfolio. Optimized for near-zero cost on Google Cloud Run with document and vector-index snapshot sync in GCS, plus per-IP rate limiting and token usage tracking in PostgreSQL (Supabase).",
+          tags: ["Python", "FastAPI", "LangChain", "RAG", "ChromaDB", "Gemini", "Cloud Run", "Supabase"],
+        },
+        {
           name: "Generative Pseudo-Relevance Feedback",
           category: "Information Retrieval",
           categoryColor: "blue",
@@ -308,7 +328,7 @@ export const content = {
           repoUrl: "https://github.com/matiasrolon/ri-query-optimization-by-rag",
           description:
             "Framed within Information Retrieval, this research compares basic query expansion methods with a novel approach based on generating additional terms using a contextualized LLM. The goal is to optimize the user's original query, creating a new one that achieves better results.",
-          tags: ["LLM", "Query Expansion", "RAG", "Python"],
+          tags: ["LLM", "Query Expansion", "OpenAI API", "Python"],
         },
         {
           name: "Bankruptcy Prediction by Ensemble Methods",
