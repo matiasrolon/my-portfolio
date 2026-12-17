@@ -15,18 +15,18 @@ export const content = {
     },
     hero: {
       name: "Matias Rolón",
-      role: "Software Engineer",
+      role: "AI Engineer · Python & AWS",
       location: "Moreno, Buenos Aires, Argentina",
       cta: "Hablemos",
       cvLabel: "Descargar CV",
-      cvHref: "./cv-matias-rolon-software-engineer-es.pdf",
+      cvHref: "./cv-matias-rolon-ai-engineer.pdf",
     },
     profile: {
       label: "Sobre mi",
       body: [
         "Soy un ingeniero de software con más de 5 años de experiencia, liderando equipos en los últimos 3 años, con foco en la integración y mejora de productos B2B y B2C para el sector turístico, aplicando arquitecturas escalables en AWS.",
         "Mi experiencia técnica incluye principalmente el desarrollo de APIs utilizando todo tipo de frameworks (FastAPI, Django, Serverless), la optimización de performance de las mismas y la creación de dashboards en AWS QuickSight para el análisis de ventas y KPIs.",
-        "Actualmente desarrollo y aprendo sobre aplicaciones con LLMs tanto en el ámbito académico como en proyectos personales y poseo bases sólidas de machine learning, en especial para modelos predictivos (fraude, bancarrota).",
+        "Actualmente desarrollo aplicaciones con LLMs en producción, además de proyectos académicos y personales, y poseo bases sólidas de machine learning, en especial para modelos predictivos (fraude, bancarrota).",
         "Soy Analista Programador Universitario y estoy cursando la parte final de la Licenciatura en Sistemas de Información.",
         "En mi tiempo libre me apasiona leer ciencia ficción y hacer deporte.",
       ],
@@ -35,13 +35,13 @@ export const content = {
       label: "Conocimientos",
       groups: [
         { title: "Lenguajes", icon: "code", items: ["Python", "SQL", "JavaScript"] },
-        { title: "IA/ML", icon: "sparkles", items: ["LLMs", "prompt engineering", "OpenAI API", "scikit-learn", "pandas"] },
+        { title: "IA/ML", icon: "sparkles", items: ["LLMs", "LangChain", "RAG", "prompt engineering", "OpenAI API", "scikit-learn", "pandas"] },
         { title: "Backend", icon: "server", items: ["Django", "FastAPI", "Serverless Framework", "GraphQL"] },
         { title: "Cloud (AWS)", icon: "cloud", items: ["Lambda", "DynamoDB", "SQS", "CloudWatch", "ECS", "API Gateway", "QuickSight"] },
         { title: "Bases de datos", icon: "database", items: ["PostgreSQL", "Supabase", "MySQL", "SQL Server", "MongoDB", "Redis"] },
         { title: "Frontend", icon: "layout", items: ["React", "Next.js", "Redux","Material UI"] },
-        { title: "Herramientas", icon: "tools", items: ["Git/GitHub", "Docker", "Claude Code", "ClickUp"] },
-        { title: "Idiomas", icon: "globe", items: ["Español (nativo)", "Inglés (Conversacional - B1)"] },
+        { title: "Herramientas", icon: "tools", items: ["Git/GitHub", "GitHub Actions", "Docker", "Claude Code", "ClickUp"] },
+        { title: "Idiomas", icon: "globe", items: ["Español (nativo)", "Inglés (Conversacional)"] },
       ],
     },
     experience: {
@@ -57,8 +57,9 @@ export const content = {
               role: "Tech Lead",
               period: "Mar 2024 — Nov 2026",
               bullets: [
-                "Liderazgo de un equipo de 3 desarrolladores: asignación de tareas, seguimiento de entregas (ClickUp) y code reviews. Definición de prioridades técnicas junto a Producto y el área de QA.",
-                "Diseño de la arquitectura backend de microservicios sobre AWS (ECS, API Gateway) para sistemas de venta online de vuelos y hoteles.",
+                "Liderazgo de un equipo de 3 desarrolladores: asignación de tareas, seguimiento de entregas (ClickUp) y code reviews.",
+                "Diseño de la arquitectura backend de microservicios sobre AWS (ECS, API Gateway) para sistemas de venta online de vuelos y hoteles, definiendo prioridades técnicas junto a Producto y el área de QA.",
+                "Diseño e implementación de un pipeline RAG (LLMs, embeddings, bases de datos vectoriales) para chatbots personalizados.",
                 "Desarrollo de dashboards de Business Intelligence en AWS QuickSight para el seguimiento de ventas y KPIs del área comercial.",
               ],
             },
@@ -66,7 +67,8 @@ export const content = {
               role: "Full Stack Developer",
               period: "Abr 2021 — Feb 2024",
               bullets: [
-                "Desarrollo de APIs REST en Python (FastAPI, Django, Serverless Framework) con test unitarios.",
+                "Desarrollo de APIs REST en Python (FastAPI, Django, Serverless Framework) con tests unitarios y de integración.",
+                "Desarrollo de modelos de regresión de machine learning para la detección de pagos fraudulentos.",
                 "Desarrollo frontend con React, utilizando librerías como Redux y Material UI.",
                 "Despliegue y operación en AWS (Lambda, DynamoDB, SQS, CloudWatch).",
               ],
@@ -94,7 +96,7 @@ export const content = {
           place: "Universidad Nacional de Luján",
           logo: "./unlu.png",
           url: "https://www.unlu.edu.ar/carg-sistemas-1713.html",
-          period: "En progreso — 38/41 materias completadas",
+          period: "En progreso — 39/41 materias completadas",
         },
         {
           title: "Analista Programador Universitario",
@@ -154,6 +156,36 @@ export const content = {
     footer: {
       text: "Construido con React 19 + Vite.",
     },
+    chatbot: {
+      fabLabel: "Asistente IA",
+      openLabel: "Abrir asistente IA",
+      closeLabel: "Cerrar asistente IA",
+      clearLabel: "Limpiar conversación",
+      title: "Asistente IA",
+      subtitle: "Preguntame sobre mi experiencia o proyectos",
+      greeting:
+        "¡Hola! Soy el asistente virtual del portfolio de Matias Rolón. Podés preguntarme sobre su experiencia, habilidades, proyectos o formación.",
+      suggestionsLabel: "Preguntas sugeridas",
+      suggestions: [
+        "¿Qué experiencia tiene en IA?",
+        "¿Qué tecnologías usa en AWS?",
+        "Contame sobre su rol como Tech Lead",
+      ],
+      inputLabel: "Escribí tu pregunta",
+      placeholder: "Escribí una pregunta...",
+      sendLabel: "Enviar mensaje",
+      thinkingLabel: "Generando respuesta",
+      poweredBy: "Powered by RAG + Gemini",
+      quotaLabel: "{used}/{limit} consultas hoy",
+      rateLimitError:
+        "Se alcanzó el límite de consultas por hoy. Intentá nuevamente más tarde.",
+      rateLimitErrorWithTime:
+        "Se alcanzó el límite de consultas por hoy. Podés volver a intentar en aprox. {time}.",
+      networkError:
+        "No se pudo conectar con el asistente. Verificá tu conexión e intentá de nuevo.",
+      genericError:
+        "Ocurrió un error al generar la respuesta. Intentá nuevamente.",
+    },
   },
 
   en: {
@@ -171,18 +203,18 @@ export const content = {
     },
     hero: {
       name: "Matias Rolón",
-      role: "Software Engineer",
+      role: "AI Engineer · Python & AWS",
       location: "Buenos Aires, Argentina",
       cta: "Let's talk",
       cvLabel: "Download CV",
-      cvHref: "./cv-matias-rolon-software-engineer-en.pdf",
+      cvHref: "./cv-matias-rolon-ai-engineer.pdf",
     },
     profile: {
       label: "About me",
       body: [
         "I am a software engineer with 5+ years of experience, leading teams over the past 3 years, focused on integrating and improving B2B and B2C products for the travel industry using scalable AWS architectures.",
         "My technical experience mainly includes developing APIs across various frameworks (FastAPI, Django, Serverless), optimizing their performance, and building dashboards in AWS QuickSight for sales and KPI analysis.",
-        "I currently build and learn about LLM applications across both academic and personal projects, backed by a solid foundation in machine learning, particularly for predictive models (fraud, bankruptcy).",
+        "I currently build LLM-powered applications in production, as well as academic and personal projects, backed by a solid foundation in machine learning, particularly for predictive models (fraud, bankruptcy).",
         "I am a University Programmer Analyst and am currently in the final stage of a Bachelor's Degree in Information Systems.",
         "In my free time, I am passionate about reading sci-fi and staying active through sports.",
       ],
@@ -191,13 +223,13 @@ export const content = {
       label: "Skills",
       groups: [
         { title: "Languages", icon: "code", items: ["Python", "SQL", "JavaScript"] },
-        { title: "AI/ML", icon: "sparkles", items: ["LLMs", "prompt engineering", "OpenAI API", "scikit-learn", "pandas"] },
+        { title: "AI/ML", icon: "sparkles", items: ["LLMs", "LangChain", "RAG", "prompt engineering", "OpenAI API", "scikit-learn", "pandas"] },
         { title: "Backend", icon: "server", items: ["Django", "FastAPI", "Serverless Framework", "GraphQL"] },
         { title: "Cloud (AWS)", icon: "cloud", items: ["Lambda", "DynamoDB", "SQS", "CloudWatch", "ECS", "API Gateway", "QuickSight"] },
         { title: "Databases", icon: "database", items: ["PostgreSQL", "Supabase", "MySQL", "SQL Server", "MongoDB", "Redis"] },
         { title: "Frontend", icon: "layout", items: ["React", "Next.js", "Redux","Material UI"] },
-        { title: "Tools", icon: "tools", items: ["Git/GitHub", "Docker", "Claude Code", "ClickUp"] },
-        { title: "Languages", icon: "globe", items: ["Spanish (Native)", "English (Conversational - B1)"] },
+        { title: "Tools", icon: "tools", items: ["Git/GitHub", "GitHub Actions", "Docker", "Claude Code", "ClickUp"] },
+        { title: "Languages", icon: "globe", items: ["Spanish (Native)", "English (Conversational)"] },
       ],
     },
     experience: {
@@ -214,8 +246,8 @@ export const content = {
               period: "Mar 2024 — Nov 2026",
               bullets: [
                 "Led a team of 3 developers: task assignment, delivery tracking (ClickUp) and code reviews.",
-                "Defined technical priorities with Product and coordinated with the QA team.",
-                "Designed a microservices backend architecture on AWS (ECS, API Gateway) for online booking systems for flights, hotels and other travel products.",
+                "Designed a microservices backend architecture on AWS (ECS, API Gateway) for online flight and hotel booking systems, defining technical priorities with the Product and QA teams.",
+                "Designed and built a RAG pipeline (LLMs, embeddings, vector database) for custom chatbots.",
                 "Built Business Intelligence dashboards in AWS QuickSight to track sales, bookings and KPIs for the commercial team.",
               ],
             },
@@ -223,7 +255,8 @@ export const content = {
               role: "Full Stack Developer",
               period: "Apr 2021 — Feb 2024",
               bullets: [
-                "Developed REST APIs in Python (Django, FastAPI, Serverless) with unit tests.",
+                "Developed REST APIs in Python (Django, FastAPI, Serverless) with unit and integration tests.",
+                "Built machine learning regression models to detect fraudulent payments.",
                 "Built frontend projects with React, using libraries such as Redux and Material UI.",
                 "Deployed and operated services on AWS (Lambda, DynamoDB, SQS, CloudWatch).",
               ],
@@ -251,7 +284,7 @@ export const content = {
           place: "Universidad Nacional de Luján",
           logo: "./unlu.png",
           url: "https://www.unlu.edu.ar/carg-sistemas-1713.html",
-          period: "In progress — 38/41 courses completed",
+          period: "In progress — 39/41 courses completed",
         },
         {
           title: "University Programmer Analyst (intermediate degree)",
@@ -310,6 +343,36 @@ export const content = {
     },
     footer: {
       text: "Built with React 19 + Vite.",
+    },
+    chatbot: {
+      fabLabel: "AI Assistant",
+      openLabel: "Open AI assistant",
+      closeLabel: "Close AI assistant",
+      clearLabel: "Clear conversation",
+      title: "AI Assistant",
+      subtitle: "Ask me about Matias' experience or projects",
+      greeting:
+        "Hi! I'm the virtual assistant for Matias Rolón's portfolio. Ask me anything about his experience, skills, projects, or education.",
+      suggestionsLabel: "Suggested questions",
+      suggestions: [
+        "What's his experience with AI?",
+        "What AWS technologies does he use?",
+        "Tell me about his Tech Lead role",
+      ],
+      inputLabel: "Type your question",
+      placeholder: "Ask a question...",
+      sendLabel: "Send message",
+      thinkingLabel: "Generating response",
+      poweredBy: "Powered by RAG + Gemini",
+      quotaLabel: "{used}/{limit} requests today",
+      rateLimitError:
+        "Daily request limit reached. Please try again later.",
+      rateLimitErrorWithTime:
+        "Daily request limit reached. Please try again in approx. {time}.",
+      networkError:
+        "Couldn't reach the assistant. Please check your connection and try again.",
+      genericError:
+        "Something went wrong generating a response. Please try again.",
     },
   },
 };

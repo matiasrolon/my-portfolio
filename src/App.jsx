@@ -8,6 +8,7 @@ import Experience from "./components/Experience";
 import Education from "./components/Education";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
+import Chatbot from "./components/Chatbot";
 
 function getInitialLang() {
   const saved = typeof window !== "undefined" ? window.__cvLang : null;
@@ -50,6 +51,7 @@ export default function App() {
       <Education t={t} />
       <Projects t={t} />
       <Contact t={t} />
+      <Chatbot t={t} lang={lang} />
     </Layout>
   );
 }
